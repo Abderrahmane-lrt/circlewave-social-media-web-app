@@ -21,13 +21,13 @@ const NavBar = () => {
           <Image
             src={"/header_logo.png"}
             alt="Header Logo "
-            width={32}
+            width={35}
             height={32}
-            className="rounded"
+            className="rounded-[50%]"
           />
-          <span className="pt-1 pl-2 pb-1 font-extrabold text-xl font tracking-[3px] ">
+          {/* <span className="pt-1 pl-2 pb-1 font-extrabold text-xl font tracking-[3px] ">
             circlewave
-          </span>
+          </span> */}
         </Link>
       </div>
       {/* CENTER */}
@@ -35,19 +35,19 @@ const NavBar = () => {
         {/* LINKS  */}
         <div className="flex justify-center items-center gap-10">
           <Link href={"/"} className="flex gap-2">
-            <i className="bi bi-house-fill text-blue-700"></i>
+            <i className="bi bi-house-fill font-extrabold"></i>
             <span className="font-medium">Home</span>
           </Link>
           <Link href={"/"} className="flex gap-2">
-            <i className="bi bi-people-fill text-blue-700"></i>
+            <i className="bi bi-people-fill font-extrabold"></i>
             <span className="font-medium">Friends</span>
           </Link>
           <Link href={"/"} className="flex gap-2">
-            <i className="bi bi-collection-fill text-blue-700"></i>
+            <i className="bi bi-collection-fill font-extrabold"></i>
             <span className="font-medium">Stories</span>
           </Link>
         </div>
-          <div className="hidden xl:flex p-[7px] rounded bg-slate-100 items-center ml-16">
+          <div className="hidden xl:flex p-[7px] rounded bg-slate-100 items-center ml-16 px-10 ">
             <input type="text" placeholder="search...." className="bg-transparent outline-none" />
             <Image src={'/search.png'} alt="search logo"  width={16} height={16}/>
 
@@ -98,7 +98,7 @@ const NavBar = () => {
           </SignedIn>
           <SignedOut>
             <div className="flex gap-2">
-              <i className="bi bi-person-fill text-blue-700"></i>
+              <i className="bi bi-person-fill text-black text-[19px]"></i>
               <Link href={"/sign-in"} className="font-medium">
                 Login / Register{" "}
               </Link>

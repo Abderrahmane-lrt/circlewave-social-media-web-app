@@ -11,17 +11,17 @@ const MobileMenu = () => {
     <div className={`lg:hidden pt-1 `}>
       <div className="flex flex-col gap-1" onClick={(e) => setIsOpen(!isOpen)}>
         <div
-          className={`w-6 h-1 bg-blue-500 rounded-sm ${
+          className={`w-6 h-1 bg-black rounded-sm ${
             isOpen ? "rotate-45" : ""
           } origin-left ease-in-out duration-500`}
         />
         <div
-          className={`w-6 h-1 bg-blue-500 rounded-sm ${
+          className={`w-6 h-1 bg-black rounded-sm ${
             isOpen ? "opacity-0" : ""
           } origin-left ease-in-out duration-500`}
         />
         <div
-          className={`w-6 h-1 bg-blue-500 rounded-sm ${
+          className={`w-6 h-1 bg-black rounded-sm ${
             isOpen ? "-rotate-45" : ""
           } origin-left ease-in-out duration-500`}
         />
